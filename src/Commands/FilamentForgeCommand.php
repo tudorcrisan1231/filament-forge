@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace Tudorcrisan1231\FilamentForge\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class FilamentForgeCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'filament-forge';
 
     public $description = 'My command';
 

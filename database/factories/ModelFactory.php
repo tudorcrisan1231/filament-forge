@@ -1,6 +1,6 @@
 <?php
 
-namespace VendorName\Skeleton\Database\Factories;
+namespace Tudorcrisan1231\FilamentForge\Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
 
